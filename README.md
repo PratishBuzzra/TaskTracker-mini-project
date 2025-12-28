@@ -28,7 +28,7 @@ To run this project locally, follow these steps:
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/react-task-tracker.git
+git clone https://github.com/PratishBuzzra/TaskTracker-mini-project.git
 
 # Navigate to the project folder
 cd react-task-tracker
